@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "Sheet Music Analyzer",
+    "slug": "sheet-music-key-analyzer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "sheetmusic",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sheetmusic.analyzer",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs camera access to photograph sheet music for analysis.",
+        "NSPhotoLibraryUsageDescription": "This app needs photo library access to select sheet music images for analysis.",
+        "NSMicrophoneUsageDescription": "This app may need microphone access for audio features."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.sheetmusic.analyzer",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Sheet Music Analyzer to access your camera to photograph sheet music."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Sheet Music Analyzer to access your photos to select sheet music images."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
